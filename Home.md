@@ -7,3 +7,6 @@ Planned feature list of v0.1:
 * Load object mesh
 * Run optimization method
 * Save the result to a file
+
+TODO:
+Core mesh pipeline.
